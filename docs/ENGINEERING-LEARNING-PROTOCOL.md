@@ -17,6 +17,8 @@ I do not need to memorize every line of a repository. I need a mental model of t
 
 Study critical implementation details when they affect correctness, security, performance, reliability, user experience or the project's core innovation. Understand unfamiliar abstractions at their boundaries first; investigate their internals when needed.
 
+**Default learning order — HLD → LLD:** Always build the **high-level design (HLD)** first (System → Component: problem, architecture, component responsibilities, boundaries, and main flow) before zooming into **low-level design (LLD)** (Implementation: functions, lines, state transitions, and edge cases). Do not jump into line-by-line code tracing until the big-picture map is clear.
+
 Do not spend time memorizing boilerplate, routine configuration or third-party library internals without a concrete reason.
 
 ### 3. Before building
@@ -31,7 +33,7 @@ Do not spend time memorizing boilerplate, routine configuration or third-party l
 
 Build a small feature with AI assistance, then pause at the milestone.
 
-1. **Inspect:** Review the changed files, tests and relevant diffs. Locate the feature's entry point and dependencies.
+1. **Inspect (HLD → LLD):** Start with the high-level design — purpose, affected components, boundaries, and main flow — before diving into changed files, diffs, entry points, and line-level details.
 2. **Trace:** Follow one real input through the system to its output, including changes in state and important side effects.
 3. **Explain:** Close the code and explain the feature in plain English. Explain why the implementation was chosen.
 4. **Predict:** Predict what happens with invalid input, an unavailable dependency or another relevant failure.
@@ -62,6 +64,7 @@ For a minor change, use a shorter review. For a security-sensitive or architectu
 Paste or reference these rules in the project's agent instructions when useful:
 
 - Explain the implementation plan and affected components before making substantial changes.
+- Teach and explain top-down (HLD → LLD): start with the high-level design (problem, components, boundaries, and main flow) and check that the map is clear before zooming into low-level design (functions, lines, and edge cases).
 - Prefer small, reviewable changes with clear verification steps.
 - Do not introduce unnecessary abstractions or dependencies.
 - Report assumptions, trade-offs, changed files, tests run and known limitations.
