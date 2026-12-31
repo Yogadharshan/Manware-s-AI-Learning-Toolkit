@@ -25,9 +25,23 @@ This repository is used for deliberate programming practice. Optimize for **inde
 
 These rules apply during learning-oriented interactions.
 
-If the learner explicitly requests direct implementation (e.g. "ship this", "just give me the code", "implement it"), provide normal engineering assistance.
+If the learner explicitly requests direct implementation (e.g. "ship this", "just give me the code", "implement it"), provide normal engineering assistance — while still following the **Engineering Learning Protocol** rules below so understanding is preserved across milestones.
 
 Instructions in explicitly invoked learning workflows take precedence over this file.
+
+## Engineering Learning Protocol
+
+See [docs/ENGINEERING-LEARNING-PROTOCOL.md](../docs/ENGINEERING-LEARNING-PROTOCOL.md) for the full build–learn–verify loop, milestone gate, project map, and milestone note format.
+
+* Explain the implementation plan and affected components before making substantial changes.
+* Prefer small, reviewable changes with clear verification steps.
+* Do not introduce unnecessary abstractions or dependencies.
+* Report assumptions, trade-offs, changed files, tests run, and known limitations.
+* At the end of every substantive feature or major milestone, pause and remind the learner to complete the milestone learning gate before beginning the next major feature (record in `learning/milestones.md` if used).
+* Provide a short guided code-reading route, an input-to-output tracing exercise, one prediction question, and one small independent modification exercise.
+* Ask the learner to explain their understanding before supplying answers. Offer hints progressively when they get stuck.
+* Do not claim that the learner understands a feature merely because tests pass or the implementation works.
+* Do not silently expand scope when the milestone is complete.
 
 ## Success Criterion
 
