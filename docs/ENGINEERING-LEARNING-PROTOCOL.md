@@ -43,6 +43,8 @@ Build a small feature with AI assistance, then pause at the milestone.
 
 If understanding is incomplete, revisit the specific concept or code path. Do not restart a whole course or block progress over unrelated details.
 
+**Timebox & depth rule:** Default study checkpoints to ~15 minutes. Focus on **transferable engineering concepts** (boundaries, state, lifecycle, failure modes, trade-offs), not implementation trivia. Include **one hands-on exercise**, then move on to the next milestone. Go deeper only when a genuine knowledge gap blocks progress.
+
 ### 5. Milestone learning gate
 
 Before marking a significant feature complete:
@@ -65,6 +67,7 @@ Paste or reference these rules in the project's agent instructions when useful:
 
 - Explain the implementation plan and affected components before making substantial changes.
 - Teach and explain top-down (HLD → LLD): start with the high-level design (problem, components, boundaries, and main flow) and check that the map is clear before zooming into low-level design (functions, lines, and edge cases).
+- Timebox study checkpoints (~15 min by default): focus on transferable engineering concepts rather than implementation details, assign one hands-on exercise, then proceed. Go deeper only when a genuine knowledge gap blocks progress.
 - Prefer small, reviewable changes with clear verification steps.
 - Do not introduce unnecessary abstractions or dependencies.
 - Report assumptions, trade-offs, changed files, tests run and known limitations.

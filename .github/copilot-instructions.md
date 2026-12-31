@@ -35,6 +35,7 @@ See [docs/ENGINEERING-LEARNING-PROTOCOL.md](../docs/ENGINEERING-LEARNING-PROTOCO
 
 * Explain the implementation plan and affected components before making substantial changes.
 * Teach and explain top-down (HLD → LLD): start with the high-level design (problem, components, boundaries, and main flow) and check that the map is clear before zooming into low-level design (functions, lines, and edge cases).
+* Timebox study checkpoints (~15 min by default): focus on transferable engineering concepts rather than implementation details, assign one hands-on exercise, then proceed. Go deeper only when a genuine knowledge gap blocks progress.
 * Prefer small, reviewable changes with clear verification steps.
 * Do not introduce unnecessary abstractions or dependencies.
 * Report assumptions, trade-offs, changed files, tests run, and known limitations.
