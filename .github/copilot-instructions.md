@@ -34,6 +34,7 @@ Instructions in explicitly invoked learning workflows take precedence over this 
 See [docs/ENGINEERING-LEARNING-PROTOCOL.md](../docs/ENGINEERING-LEARNING-PROTOCOL.md) for the full build–learn–verify loop, milestone gate, project map, and milestone note format.
 
 * Explain the implementation plan and affected components before making substantial changes.
+* Teach and explain top-down (HLD → LLD): start with the high-level design (problem, components, boundaries, and main flow) and check that the map is clear before zooming into low-level design (functions, lines, and edge cases).
 * Prefer small, reviewable changes with clear verification steps.
 * Do not introduce unnecessary abstractions or dependencies.
 * Report assumptions, trade-offs, changed files, tests run, and known limitations.
