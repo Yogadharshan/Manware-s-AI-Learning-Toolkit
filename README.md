@@ -147,16 +147,29 @@ Skills are reusable behaviors that work across multiple workflows. You don't inv
 
 ---
 
+## Engineering Learning Protocol
+
+See [docs/ENGINEERING-LEARNING-PROTOCOL.md](docs/ENGINEERING-LEARNING-PROTOCOL.md) for the reusable guide to building and learning with AI:
+
+- **Three levels of understanding:** System, Component, and Implementation.
+- **Build–learn–verify loop:** Inspect → Trace → Explain → Predict → Modify → Verify → Record.
+- **Milestone learning gate:** Pause after every significant feature to verify understanding before moving on (rules are embedded in `.agents/rules/learning-companion.md`).
+- **Templates:** Use `learning/milestones.md` for milestone notes and `learning/project-map.md` for the lightweight system map.
+
+---
+
 ## Learning Logs (Optional)
 
 A lightweight folder for recording meaningful learning events. You don't need to update these after every interaction, but only when something sticks, or at the end of the day.
 
 ```
 learning/
-├── mistakes.md    # Bugs, misconceptions, recurring patterns
-├── concepts.md    # Durable understanding worth keeping
-├── questions.md   # Unresolved questions to revisit
-└── review.md      # Retrieval prompts and review metadata
+├── mistakes.md      # Bugs, misconceptions, recurring patterns
+├── concepts.md      # Durable understanding worth keeping
+├── questions.md     # Unresolved questions to revisit
+├── review.md        # Retrieval prompts and review metadata
+├── milestones.md    # Milestone learning gate checklist & notes
+└── project-map.md   # Lightweight living system map
 ```
 
 The `retrieve` workflow reads these files to personalize your review sessions.
@@ -191,7 +204,9 @@ AI will switch to normal engineering mode. The learning rules only apply when yo
 │   ├── learning-companion.md  # Activate as Always On
 │   └── workflows/             # Reusable workflow rule files
 └── skills/                    # 4 reusable AI behaviors
-learning/                      # Optional learning logs
+docs/
+└── ENGINEERING-LEARNING-PROTOCOL.md # Build–learn–verify guide & milestone gate
+learning/                            # Optional learning logs & templates
 ```
 
 ---
